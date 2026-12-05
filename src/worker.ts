@@ -6,7 +6,7 @@ import { UniverSheetsFilterWorkerPreset } from '@univerjs/preset-sheets-filter/w
 createUniver({
   locale: LocaleType.ZH_CN,
   locales: {
-    zhCN: {},
+    [LocaleType.ZH_CN]: {},
   },
   presets: [
     UniverSheetsCoreWorkerPreset(),
